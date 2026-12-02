@@ -1,0 +1,204 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Registration Confirmation &amp; My Registrations — CampusConnect</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#6D5EF8',
+        'on-primary': '#FFFFFF',
+        'primary-hover': '#5543DF',
+        'primary-container': '#F3EEFF',
+        'on-primary-container': '#2600A1',
+        'surface': '#F8FAFC',
+        'on-surface': '#111827',
+        'surface-card': '#FFFFFF',
+        'on-surface-card': '#111827',
+        'surface-muted': '#EFF1F3',
+        'on-surface-muted': '#475569',
+        'secondary-text': '#475569',
+        'outline': '#CBD5E1',
+        'outline-subtle': '#E2E8F0',
+        'success': '#10B981',
+        'on-success': '#052E16',
+        'success-container': '#ECFDF5',
+        'on-success-container': '#065F46',
+        'coral': '#F97360',
+        'on-coral': '#450A0A',
+        'coral-container': '#FFF1F0',
+        'on-coral-container': '#9A2414',
+        'disabled-bg': '#E2E8F0',
+        'disabled-text': '#475569',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'xs': '4px',
+        'sm': '8px',
+        'md': '16px',
+        'lg': '24px',
+        'xl': '32px',
+        'section': '48px',
+      },
+      fontFamily: {
+        'display': ['"Red Hat Text"', 'sans-serif'],
+        'headline': ['"Red Hat Text"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '28px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '220ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&amp;family=Red+Hat+Text:wght@600;700&amp;family=Spline+Sans+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-surface text-on-surface font-body">
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+    <!-- Top Navigation Bar -->
+    <header class="w-full bg-surface-card border-b border-outline-subtle sticky top-0 z-20">
+      <nav aria-label="Primary Navigation" class="max-w-7xl mx-auto px-md sm:px-lg lg:px-xl py-md flex flex-wrap items-center justify-between gap-md">
+        <a href="../explore-events/ExploreEvents.html" class="inline-flex items-center gap-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded">
+          <span class="w-8 h-8 rounded bg-primary text-on-primary inline-flex items-center justify-center">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">hub</span>
+          </span>
+          <span data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface font-bold">CampusConnect</span>
+        </a>
+
+        <div class="flex items-center gap-sm sm:gap-lg">
+          <a href="../explore-events/ExploreEvents.html" class="px-md py-sm rounded text-secondary-text hover:text-on-surface hover:bg-surface-muted font-label text-label-lg transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg">Explore Events</span>
+          </a>
+          <a href="RegistrationConfirmation.html" aria-current="page" class="px-md py-sm rounded bg-primary-container text-on-primary-container font-label text-label-lg transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg">My Registrations</span>
+          </a>
+        </div>
+
+        <div data-component-id="chip-with-icon" data-component-type="chip" data-component-variant="with-icon" class="inline-flex items-center gap-sm px-md py-xs rounded-full bg-surface-muted border border-outline-subtle text-on-surface">
+          <span class="w-6 h-6 rounded-full bg-primary-container text-on-primary-container inline-flex items-center justify-center">
+            <span class="material-symbols-outlined text-body-md" aria-hidden="true">person</span>
+          </span>
+          <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-secondary-text">student1@campus.edu</span>
+        </div>
+      </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 w-full max-w-4xl mx-auto px-md sm:px-lg lg:px-xl py-xl flex flex-col gap-xl">
+      <!-- Success Confirmation Card -->
+      <section aria-label="Registration Confirmation">
+        <div class="bg-surface-card border border-outline-subtle rounded-md p-xl shadow-sm flex flex-col items-center text-center gap-md">
+          <div class="w-16 h-16 rounded-full bg-success-container text-success inline-flex items-center justify-center">
+            <span class="material-symbols-outlined text-display-lg" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">check_circle</span>
+          </div>
+
+          <span data-component-id="chip-success" data-component-type="chip" data-component-variant="action" class="inline-flex items-center gap-xs px-md py-xs rounded-full bg-success-container text-on-success-container font-label text-label-md">
+            <span data-design-text-token="label-md">Confirmed</span>
+          </span>
+
+          <h1 data-design-text-token="display-lg" class="font-headline text-display-lg-mobile md:text-display-lg text-on-surface text-balance">
+            You&#39;re Registered for AI Build Night!
+          </h1>
+
+          <p data-design-text-token="body-lg" class="font-body text-body-lg text-secondary-text max-w-prose text-pretty">
+            A calendar invite and check-in pass have been sent to student1@campus.edu. Present your student ID at Main Seminar Hall.
+          </p>
+
+          <a href="#my-registrations" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-sm px-lg py-md bg-primary hover:bg-primary-hover text-on-primary rounded font-label text-label-lg transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg">Go to My Registrations</span>
+          </a>
+        </div>
+      </section>
+
+      <!-- My Registrations List -->
+      <section id="my-registrations" class="flex flex-col gap-md">
+        <div class="flex items-center justify-between gap-md">
+          <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-surface">
+            My Registrations
+          </h2>
+          <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-secondary-text tabular-nums">
+            3 upcoming
+          </span>
+        </div>
+
+        <div class="grid grid-cols-1 gap-md">
+          <!-- Registration 1 -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-surface-card border border-outline-subtle rounded-md p-lg shadow-sm flex flex-col sm:flex-row sm:items-center justify-between gap-md">
+            <header class="flex flex-col gap-xs">
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-on-surface-card">AI Build Night</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-secondary-text">Apr 12, 2025 · 5:00 PM · Main Seminar Hall</p>
+            </header>
+            <span class="self-start sm:self-center inline-flex items-center gap-xs px-md py-xs rounded-full bg-success-container text-on-success-container font-label text-label-md">
+              <span class="material-symbols-outlined text-body-md" aria-hidden="true">check_circle</span>
+              <span data-design-text-token="label-md">Registered</span>
+            </span>
+          </article>
+
+          <!-- Registration 2 -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-surface-card border border-outline-subtle rounded-md p-lg shadow-sm flex flex-col sm:flex-row sm:items-center justify-between gap-md">
+            <header class="flex flex-col gap-xs">
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-on-surface-card">Spring Open Source Jam</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-secondary-text">Apr 18, 2025 · 2:00 PM · Innovation Commons</p>
+            </header>
+            <span class="self-start sm:self-center inline-flex items-center gap-xs px-md py-xs rounded-full bg-success-container text-on-success-container font-label text-label-md">
+              <span class="material-symbols-outlined text-body-md" aria-hidden="true">check_circle</span>
+              <span data-design-text-token="label-md">Registered</span>
+            </span>
+          </article>
+
+          <!-- Registration 3 -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-surface-card border border-outline-subtle rounded-md p-lg shadow-sm flex flex-col sm:flex-row sm:items-center justify-between gap-md">
+            <header class="flex flex-col gap-xs">
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-on-surface-card">Applied LLM Systems Workshop</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-secondary-text">Apr 22, 2025 · 4:30 PM · CS Auditorium 101</p>
+            </header>
+            <span class="self-start sm:self-center inline-flex items-center gap-xs px-md py-xs rounded-full bg-success-container text-on-success-container font-label text-label-md">
+              <span class="material-symbols-outlined text-body-md" aria-hidden="true">check_circle</span>
+              <span data-design-text-token="label-md">Registered</span>
+            </span>
+          </article>
+        </div>
+      </section>
+    </main>
+  </div>
+
+
+</body></html>

@@ -1,0 +1,14 @@
+﻿# Secrets and local configuration
+.env
+.env.*
+!.env.example
+
+# Dependencies and generated files
+.venv/
+**/node_modules/
+__pycache__/
+*.py[cod]
+
+# macOS archive metadata
+**/__MACOSX/
+.DS_Store
